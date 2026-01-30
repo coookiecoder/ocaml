@@ -1,10 +1,14 @@
 let ft_string_all (func: char -> bool) (value: string) =
-    let result = ref true in
-    for current = 0 to String.length value - 1 do
-        if func (String.get value current) = false then
-            result := false
-    done;
-    !result
+    let len = String.length value in
+    let rec loop i =
+        if i >= len then
+            true
+        else if func (String.get value i) = false then
+            false
+        else
+            loop (i + 1)
+    in
+    loop 0
 
 let is_digit c =
     if (c >= '0' && c <= '9') then

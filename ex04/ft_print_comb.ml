@@ -1,16 +1,28 @@
 let ft_print_comb () =
-    for first = 0 to 7 do
-        for second = first + 1 to 8 do
-            for third = second + 1 to 9 do
-                print_int first;
-                print_int second;
-                print_int third;
+    let rec loop_third first second third =
+        if third <= 9 then (
+            print_int first;
+            print_int second;
+            print_int third;
 
-                if not (first = 7 && second = 8 && third = 9) then
-                    print_string ", ";
-            done;
-        done;
-    done;
+            if not (first = 7 && second = 8 && third = 9) then
+                print_string ", ";
+            loop_third first second (third + 1)
+        )
+    in
+    let rec loop_second first second =
+        if second <= 8 then (
+            loop_third first second (second + 1);
+            loop_second first (second + 1)
+        )
+    in
+    let rec loop_first first =
+        if first <= 7 then (
+            loop_second first (first + 1);
+            loop_first (first + 1)
+        )
+    in
+    loop_first 0;
     print_char '\n';
     ()
 

@@ -1,14 +1,14 @@
 let ft_is_palindrome (s : string) =
     let len = String.length s in
-    let result = ref true in
-
-    if not (len = 0) then (
-        for i = 0 to len / 2 do
-            if not ((String.get s i) = (String.get s (len - 1 - i))) then
-                result := false;
-        done;
-    );
-    !result
+    let rec check i =
+        if i > len / 2 then
+            true
+        else if not ((String.get s i) = (String.get s (len - 1 - i))) then
+            false
+        else
+            check (i + 1)
+    in
+    if len = 0 then true else check 0
 
 let print_bool (value: bool) =
     if (value = true) then

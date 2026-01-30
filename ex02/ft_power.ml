@@ -1,14 +1,10 @@
-let ft_power (value: int) (power: int) =
+let rec ft_power (value: int) (power: int) =
     if (value = 0) then (
         0
-    ) else if (power = 0) then (
+    ) else if (power <= 0) then (
         1
     ) else (
-        let result = ref 1 in
-        for current_power = 1 to power do
-        	result := !result * value
-        done;
-        !result
+        value * ft_power value (power - 1)
     )
 
 let test () =

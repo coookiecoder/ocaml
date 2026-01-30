@@ -1,7 +1,11 @@
 let ft_print_rev (value: string) =
-    for current = String.length value - 1 downto 0 do
-    	print_char (String.get value current);
-    done;
+    let rec print_loop i =
+        if i >= 0 then (
+            print_char (String.get value i);
+            print_loop (i - 1)
+        )
+    in
+    print_loop (String.length value - 1);
     print_char '\n';
     ()
 
