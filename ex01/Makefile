@@ -1,6 +1,6 @@
-TARGET = ft_countdown
+TARGET = repeat_string
 
-SOURCES = ft_countdown.ml
+SOURCES = repeat_string.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

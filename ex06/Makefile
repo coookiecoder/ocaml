@@ -1,6 +1,6 @@
-TARGET = ft_string_all
+TARGET = iter
 
-SOURCES = ft_string_all.ml
+SOURCES = iter.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

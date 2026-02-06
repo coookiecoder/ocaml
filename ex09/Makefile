@@ -1,6 +1,6 @@
-TARGET = ft_print_comb2
+TARGET = leibniz_pi
 
-SOURCES = ft_print_comb2.ml
+SOURCES = leibniz_pi.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

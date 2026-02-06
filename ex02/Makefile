@@ -1,6 +1,6 @@
-TARGET = ft_power
+TARGET = ackermann
 
-SOURCES = ft_power.ml
+SOURCES = ackermann.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

@@ -1,6 +1,6 @@
-TARGET = ft_test_sign
+TARGET = repeat_x
 
-SOURCES = ft_test_sign.ml
+SOURCES = repeat_x.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

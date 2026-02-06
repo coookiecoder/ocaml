@@ -1,6 +1,6 @@
-TARGET = ft_print_comb
+TARGET = fibonacci
 
-SOURCES = ft_print_comb.ml
+SOURCES = fibonacci.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

@@ -1,6 +1,6 @@
-TARGET = ft_print_alphabet
+TARGET = tak
 
-SOURCES = ft_print_alphabet.ml
+SOURCES = tak.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

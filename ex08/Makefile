@@ -1,6 +1,6 @@
-TARGET = ft_rot_n
+TARGET = ft_sum
 
-SOURCES = ft_rot_n.ml
+SOURCES = ft_sum.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

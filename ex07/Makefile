@@ -1,6 +1,6 @@
-TARGET = ft_is_palindrome
+TARGET = converges
 
-SOURCES = ft_is_palindrome.ml
+SOURCES = converges.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

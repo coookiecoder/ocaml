@@ -1,6 +1,6 @@
-TARGET = ft_print_rev
+TARGET = hofstadter_mf
 
-SOURCES = ft_print_rev.ml
+SOURCES = hofstadter_mf.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
