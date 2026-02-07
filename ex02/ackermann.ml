@@ -5,13 +5,13 @@ let rec ackermann (m:int) (n:int) =
     else ackermann (m - 1) (ackermann m (n - 1))
 
 let test () =
-    print_endline (string_of_int (ackermann (-1) 7);
-    print_endline (string_of_int (ackermann 0 0);
-    print_endline (string_of_int (ackermann 2 1);
-    print_endline (string_of_int (ackermann 2 2);
-    print_endline (string_of_int (ackermann 2 3);
-    print_endline (string_of_int (ackermann 2 4);
-    print_endline (string_of_int (ackermann 4 1);
+    print_endline (string_of_int (ackermann (-1) 7));
+    print_endline (string_of_int (ackermann 0 0));
+    print_endline (string_of_int (ackermann 2 1));
+    print_endline (string_of_int (ackermann 2 2));
+    print_endline (string_of_int (ackermann 2 3));
+    print_endline (string_of_int (ackermann 2 4));
+    print_endline (string_of_int (ackermann 4 1));
     ()
 
 let () =
