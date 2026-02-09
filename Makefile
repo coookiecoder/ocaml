@@ -1,4 +1,4 @@
-SUBDIRS = ex00 ex01 ex02 ex03 ex04 ex05 ex06 ex07 ex08
+SUBDIRS = ex00 ex01 ex02 ex03
 
 all:
 	@for dir in $(SUBDIRS); do $(MAKE) all -C $$dir; done

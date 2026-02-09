@@ -1,6 +1,6 @@
-TARGET = sequence
+TARGET = Deck
 
-SOURCES = sequence.ml
+SOURCES = Deck.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

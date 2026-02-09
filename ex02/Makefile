@@ -1,6 +1,6 @@
-TARGET = gray
+TARGET = Card
 
-SOURCES = gray.ml
+SOURCES = Card.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

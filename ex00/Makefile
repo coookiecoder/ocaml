@@ -1,6 +1,6 @@
-TARGET = encode
+TARGET = Color
 
-SOURCES = encode.ml
+SOURCES = Color.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

@@ -1,6 +1,6 @@
-TARGET = crossover
+TARGET = Value
 
-SOURCES = crossover.ml
+SOURCES = Value.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
