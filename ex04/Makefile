@@ -1,6 +1,6 @@
-TARGET = fibonacci
+TARGET = nucleotides
 
-SOURCES = fibonacci.ml
+SOURCES = nucleotides.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

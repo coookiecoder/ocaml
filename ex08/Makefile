@@ -1,6 +1,6 @@
-TARGET = ft_sum
+TARGET = life
 
-SOURCES = ft_sum.ml
+SOURCES = life.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

@@ -1,6 +1,6 @@
-TARGET = hofstadter_mf
+TARGET = helix
 
-SOURCES = hofstadter_mf.ml
+SOURCES = helix.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

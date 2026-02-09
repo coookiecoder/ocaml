@@ -1,6 +1,6 @@
-TARGET = repeat_x
+TARGET = encode
 
-SOURCES = repeat_x.ml
+SOURCES = encode.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

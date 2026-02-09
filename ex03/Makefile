@@ -1,6 +1,6 @@
-TARGET = tak
+TARGET = sequence
 
-SOURCES = tak.ml
+SOURCES = sequence.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

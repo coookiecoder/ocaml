@@ -1,6 +1,6 @@
-TARGET = converges
+TARGET = ribosome
 
-SOURCES = converges.ml
+SOURCES = ribosome.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

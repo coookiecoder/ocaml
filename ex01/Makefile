@@ -1,6 +1,6 @@
-TARGET = repeat_string
+TARGET = crossover
 
-SOURCES = repeat_string.ml
+SOURCES = crossover.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

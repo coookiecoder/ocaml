@@ -1,6 +1,6 @@
-TARGET = iter
+TARGET = rna
 
-SOURCES = iter.ml
+SOURCES = rna.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

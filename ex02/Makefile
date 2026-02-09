@@ -1,6 +1,6 @@
-TARGET = ackermann
+TARGET = gray
 
-SOURCES = ackermann.ml
+SOURCES = gray.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
