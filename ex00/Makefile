@@ -1,11 +1,11 @@
-TARGET = Color
+TARGET = micronap
 
-SOURCES = Color.ml main.ml
+SOURCES = micronap.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
 OCAMLC = ocamlopt
-FLAGS =
+FLAGS = unix.cmxa
 
 all: $(TARGET)
 

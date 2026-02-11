@@ -1,6 +1,6 @@
-TARGET = Card
+TARGET = jokes
 
-SOURCES = Card.ml main.ml
+SOURCES = jokes.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
