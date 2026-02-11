@@ -1,6 +1,6 @@
-TARGET = ft_ref
+TARGET = ex01
 
-SOURCES = ft_ref.ml
+SOURCES = ex01.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

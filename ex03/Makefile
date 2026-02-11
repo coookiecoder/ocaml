@@ -1,6 +1,6 @@
-TARGET = jokes
+TARGET = ex03
 
-SOURCES = jokes.ml
+SOURCES = ex03.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

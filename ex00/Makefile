@@ -1,6 +1,6 @@
-TARGET = micronap
+TARGET = ex00
 
-SOURCES = micronap.ml
+SOURCES = ex00.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

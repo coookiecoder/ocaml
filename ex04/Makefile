@@ -1,6 +1,6 @@
-TARGET = sum
+TARGET = ex04
 
-SOURCES = sum.ml
+SOURCES = ex04.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
