@@ -1,0 +1,4 @@
+image: ocaml/opam:debian-ocaml-5.1
+build-job:
+  script:
+    - make
