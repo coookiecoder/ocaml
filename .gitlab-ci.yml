@@ -1,4 +1,7 @@
 image: ocaml/opam:debian-ocaml-5.1
-build-job:
+build-ocaml:
+  stage: build
+  tags:
+    - ocaml-builder
   script:
     - make
