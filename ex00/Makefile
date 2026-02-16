@@ -1,11 +1,11 @@
-TARGET = people
+TARGET = atom
 
-SOURCES = people.ml main.ml
+SOURCES = atom.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
 OCAMLC = ocamlopt
-FLAGS = unix.cmxa
+FLAGS =
 
 all: $(TARGET)
 

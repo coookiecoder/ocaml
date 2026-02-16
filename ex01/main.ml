@@ -1,15 +1,12 @@
 let () =
-    let random = new People.people "UwU" in
+    let water = new Molecule.water in
+    let carbon_dioxide = new Molecule.carbon_dioxide in
+    let composition_C_4 = new Molecule.composition_C_4 in
+    let methamphetamine = new Molecule.methamphetamine in
+    let trinitrotoluene = new Molecule.trinitrotoluene in
 
-    print_endline random#to_string;
-    random#talk;
-    random#die;
-
-    let random_doctor = new Doctor.doctor "OwO" 50 random in
-
-    print_endline random_doctor#to_string;
-    random_doctor#talk;
-    random_doctor#travel_in_time 100 150;
-    random_doctor#travel_in_time 150 100;
-    random_doctor#use_sonic_screwdriver;
-    random_doctor#regenerate;
+    print_endline water#to_string;
+    print_endline carbon_dioxide#to_string;
+    print_endline composition_C_4#to_string;
+    print_endline methamphetamine#to_string;
+    print_endline trinitrotoluene#to_string;

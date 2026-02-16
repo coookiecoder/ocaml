@@ -1,6 +1,6 @@
-TARGET = galifrey
+TARGET = alkan_combustion
 
-SOURCES = galifrey.ml army.ml dalek.ml doctor.ml people.ml main.ml
+SOURCES = atom.ml molecule.ml alkane.ml reaction.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

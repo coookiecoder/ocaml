@@ -1,52 +1,27 @@
+let print_mol_list (mols : (Molecule.molecule * int) list) =
+    List.iter (fun (mol, coeff) -> Printf.printf "  - %d x %s (%s)\n" coeff mol#name mol#formula) mols
+
+let print_reaction_status (r : Reaction.reaction) =
+    Printf.printf "  Is balanced? %b\n\n" r#is_balanced
+
 let () =
-    Random.self_init ();
+    let r_unbalanced = new Reaction.methane_combustion 1 1 1 1 in
 
-    print_endline "=== Human Army Construction ===";
-    let human_army = new Army.army in
+    print_mol_list r_unbalanced#get_start;
+    Printf.printf "  Yields:\n";
+    print_mol_list r_unbalanced#get_result;
+    print_reaction_status (r_unbalanced :> Reaction.reaction);
 
-    human_army#add (new People.people "Rose");
-    human_army#add (new People.people "Martha");
-    human_army#add (new People.people "Donna");
+    let r_balanced = r_unbalanced#balance in
 
-    Printf.printf "Humans in army: %d\n" (List.length human_army#get_members);
+    print_mol_list r_balanced#get_start;
+    Printf.printf "  Yields:\n";
+    print_mol_list r_balanced#get_result;
+    print_reaction_status (r_balanced :> Reaction.reaction);
 
-    print_endline "--- Human Army Destruction ---";
-    human_army#delete;
-    human_army#delete;
-    human_army#delete;
-    Printf.printf "Humans remaining: %d\n\n" (List.length human_army#get_members);
+    let r_balanced = new Reaction.methane_combustion 3 6 3 6 in
 
-    print_endline "=== Doctor Army Construction ===";
-    let doctor_army = new Army.army in
-    let companion = new People.people "Jack" in
-
-    doctor_army#add (new Doctor.doctor "Ten" 900 companion);
-    doctor_army#add (new Doctor.doctor "Eleven" 1100 companion);
-
-    Printf.printf "Doctors in army: %d\n" (List.length doctor_army#get_members);
-
-    print_endline "--- Doctor Army Destruction ---";
-    doctor_army#delete;
-    doctor_army#delete;
-    Printf.printf "Doctors remaining: %d\n\n" (List.length doctor_army#get_members);
-
-
-    print_endline "=== Dalek Army Construction ===";
-    let dalek_army = new Army.army in
-
-    for i = 1 to 4 do
-        dalek_army#add (new Dalek.dalek)
-    done;
-
-    List.iter (fun d -> print_endline d#to_string) dalek_army#get_members;
-
-    print_endline "--- Dalek Army Destruction ---";
-    while (List.length dalek_army#get_members) > 0 do
-        print_string "Removing unit... ";
-        dalek_army#delete;
-        Printf.printf "Units left: %d\n" (List.length dalek_army#get_members)
-    done;
-
-    dalek_army#delete;
-    print_endline "Successfully handled empty army deletion.";
-    print_endline "=== Simulation Complete ===";
+    print_mol_list r_balanced#get_start;
+    Printf.printf "  Yields:\n";
+    print_mol_list r_balanced#get_result;
+    print_reaction_status (r_balanced :> Reaction.reaction);

@@ -1,22 +1,26 @@
 let () =
-    let random = new People.people "UwU" in
+    let methane = new Alkane.methane in
+    let ethane = new Alkane.ethane in
+    let propane = new Alkane.propane in
+    let butane = new Alkane.butane in
+    let pentane = new Alkane.pentane in
+    let hexane = new Alkane.hexane in
+    let heptane = new Alkane.heptane in
+    let octane = new Alkane.octane in
+    let nonane = new Alkane.nonane in
+    let decane = new Alkane.decane in
+    let undecane = new Alkane.undecane in
+    let dodecane = new Alkane.dodecane in
 
-    print_endline random#to_string;
-    random#talk;
-    random#die;
-
-    let random_doctor = new Doctor.doctor "OwO" 50 random in
-
-    print_endline random_doctor#to_string;
-    random_doctor#talk;
-    random_doctor#travel_in_time 100 150;
-    random_doctor#travel_in_time 150 100;
-    random_doctor#use_sonic_screwdriver;
-    random_doctor#regenerate;
-
-    let random_dalek = new Dalek.dalek in
-
-    print_endline random_dalek#to_string;
-    random_dalek#talk;
-    random_dalek#exterminate random;
-    random_dalek#die;
+    print_endline methane#to_string;
+    print_endline ethane#to_string;
+    print_endline propane#to_string;
+    print_endline butane#to_string;
+    print_endline pentane#to_string;
+    print_endline hexane#to_string;
+    print_endline heptane#to_string;
+    print_endline octane#to_string;
+    print_endline nonane#to_string;
+    print_endline decane#to_string;
+    print_endline undecane#to_string;
+    print_endline dodecane#to_string;

@@ -1,6 +1,6 @@
-TARGET = doctor
+TARGET = molecule
 
-SOURCES = doctor.ml people.ml main.ml
+SOURCES = atom.ml molecule.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

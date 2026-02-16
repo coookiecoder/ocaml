@@ -1,6 +1,6 @@
-TARGET = dalek
+TARGET = alkane
 
-SOURCES = dalek.ml doctor.ml people.ml main.ml
+SOURCES = atom.ml molecule.ml alkane.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 
