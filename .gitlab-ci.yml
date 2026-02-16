@@ -4,4 +4,5 @@ build-ocaml:
   tags:
     - ocaml-builder
   script:
+    - make depend
     - make
