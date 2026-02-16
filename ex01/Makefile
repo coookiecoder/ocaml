@@ -1,6 +1,6 @@
-TARGET = molecule
+TARGET = app
 
-SOURCES = atom.ml molecule.ml main.ml
+SOURCES = app.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

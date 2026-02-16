@@ -1,6 +1,6 @@
-TARGET = reaction
+TARGET = try
 
-SOURCES = atom.ml molecule.ml alkane.ml reaction.ml main.ml
+SOURCES = try.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

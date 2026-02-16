@@ -1,12 +1,14 @@
-let () =
-    let water = new Molecule.water in
-    let carbon_dioxide = new Molecule.carbon_dioxide in
-    let composition_C_4 = new Molecule.composition_C_4 in
-    let methamphetamine = new Molecule.methamphetamine in
-    let trinitrotoluene = new Molecule.trinitrotoluene in
+let print_proj (p : App.project) = Printf.printf "Project: [%s] | Status: %s | Grade: %d\n"  p.name p.status p.grade
 
-    print_endline water#to_string;
-    print_endline carbon_dioxide#to_string;
-    print_endline composition_C_4#to_string;
-    print_endline methamphetamine#to_string;
-    print_endline trinitrotoluene#to_string;
+let () =
+    let p1 = { App.name = "Alpha"; status = "succeed"; grade = 90 } in
+    let p2 = { App.name = "Beta"; status = "failed"; grade = 60 } in
+
+    let combined = App.combine p1 p2 in
+
+    print_endline "--- Testing Monoid Operations ---";
+    print_proj p1;
+    print_proj p2;
+    print_proj combined;
+    print_proj (App.success p2);
+    print_proj (App.fail p1);

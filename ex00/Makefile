@@ -1,6 +1,6 @@
-TARGET = atom
+TARGET = watchtower
 
-SOURCES = atom.ml main.ml
+SOURCES = watchtower.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

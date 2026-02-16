@@ -1,6 +1,6 @@
-TARGET = alkane
+TARGET = monoid
 
-SOURCES = atom.ml molecule.ml alkane.ml main.ml
+SOURCES = monoid.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

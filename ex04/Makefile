@@ -1,6 +1,6 @@
-TARGET = alkan_combustion
+TARGET = set
 
-SOURCES = atom.ml molecule.ml alkane.ml reaction.ml main.ml
+SOURCES = set.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

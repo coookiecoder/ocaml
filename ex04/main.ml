@@ -1,27 +1,38 @@
-let print_mol_list (mols : (Molecule.molecule * int) list) =
-    List.iter (fun (mol, coeff) -> Printf.printf "  - %d x %s (%s)\n" coeff mol#name mol#formula) mols
-
-let print_reaction_status (r : Reaction.reaction) =
-    Printf.printf "  Is balanced? %b\n\n" r#is_balanced
+let print_int_set name s =
+    let () = print_string (name ^ ": { ") in
+    let () = Set.foreach s (fun x -> print_int x; print_string " ") in
+    print_endline "}"
 
 let () =
-    let r_unbalanced = new Reaction.alkane_combustion [new Alkane.methane; new Alkane.methane; new Alkane.methane] 3 3 3 in
+    let s_single = Set.return 42 in
+    print_int_set "return(42)" s_single;
 
-    print_mol_list r_unbalanced#get_start;
-    Printf.printf "  Yields:\n";
-    print_mol_list r_unbalanced#get_result;
-    print_reaction_status (r_unbalanced :> Reaction.reaction);
+    let s1 = [1; 2; 3; 4] in
+    let s2 = [3; 4; 5; 6] in
+    print_int_set "s1" s1;
+    print_int_set "s2" s2;
 
-    let r_balanced = r_unbalanced#balance in
+    let s_union = Set.union s1 s2 in
+    print_int_set "union(s1, s2)" s_union;
 
-    print_mol_list r_balanced#get_start;
-    Printf.printf "  Yields:\n";
-    print_mol_list r_balanced#get_result;
-    print_reaction_status (r_balanced :> Reaction.reaction);
+    let s_bind = Set.bind [1; 2; 3] (fun x -> [x; x * 10]) in
+    print_int_set "bind({1,2,3}, x -> {x, x*10})" s_bind;
 
-    let r_balanced = new Reaction.alkane_combustion [new Alkane.methane; new Alkane.methane; new Alkane.methane] 6 3 6 in
+    let s_inter = Set.inter s1 s2 in
+    print_int_set "inter(s1, s2)" s_inter;
 
-    print_mol_list r_balanced#get_start;
-    Printf.printf "  Yields:\n";
-    print_mol_list r_balanced#get_result;
-    print_reaction_status (r_balanced :> Reaction.reaction);
+    let s_diff = Set.diff s1 s2 in
+    print_int_set "diff(s1, s2)" s_diff;
+
+    let s_filter = Set.filter s_union (fun x -> x mod 2 = 0) in
+    print_int_set "filter(union, is_even)" s_filter;
+
+    let all_positive = Set.for_all s1 (fun x -> x > 0) in
+    print_endline ("for_all(s1, x > 0): " ^ string_of_bool all_positive);
+
+    let exists_ten = Set.exists s1 (fun x -> x = 10) in
+    print_endline ("exists(s1, x = 10): " ^ string_of_bool exists_ten);
+
+    print_string "foreach(s1) printing doubled: ";
+    let () = Set.foreach s1 (fun x -> print_int (x * 2); print_string " ") in
+    print_newline ()

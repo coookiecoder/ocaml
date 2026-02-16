@@ -1,26 +1,36 @@
 let () =
-    let methane = new Alkane.methane in
-    let ethane = new Alkane.ethane in
-    let propane = new Alkane.propane in
-    let butane = new Alkane.butane in
-    let pentane = new Alkane.pentane in
-    let hexane = new Alkane.hexane in
-    let heptane = new Alkane.heptane in
-    let octane = new Alkane.octane in
-    let nonane = new Alkane.nonane in
-    let decane = new Alkane.decane in
-    let undecane = new Alkane.undecane in
-    let dodecane = new Alkane.dodecane in
+    print_endline (string_of_int (Monoid.Calc_int.power 3 3));
+    print_endline (string_of_float (Monoid.Calc_float.power 3.0 3.0));
+    print_endline (string_of_int (Monoid.Calc_int.mul (Monoid.Calc_int.add 20 1) 2));
+    print_endline (string_of_float (Monoid.Calc_float.mul (Monoid.Calc_float.add 20.0 1.0) 2.0));
 
-    print_endline methane#to_string;
-    print_endline ethane#to_string;
-    print_endline propane#to_string;
-    print_endline butane#to_string;
-    print_endline pentane#to_string;
-    print_endline hexane#to_string;
-    print_endline heptane#to_string;
-    print_endline octane#to_string;
-    print_endline nonane#to_string;
-    print_endline decane#to_string;
-    print_endline undecane#to_string;
-    print_endline dodecane#to_string;
+    print_endline "\n*************** INT ***************\n";
+    print_string "3 plus 2 = ";
+    print_endline (string_of_int (Monoid.Calc_int.add 3 2));
+    print_string "2 plus (10 * 4) = ";
+    print_endline (string_of_int (Monoid.Calc_int.add 2 (Monoid.Calc_int.mul 10 4)));
+    print_string "3 minus 1 = ";
+    print_endline (string_of_int (Monoid.Calc_int.sub 3 1));
+    print_string "3 mult 5 = ";
+    print_endline (string_of_int (Monoid.Calc_int.mul 3 5));
+    print_string "15 div 3 = ";
+    print_endline (string_of_int (Monoid.Calc_int.div 15 3));
+    print_string "3 power 3 = ";
+    print_endline (string_of_int (Monoid.Calc_int.power 3 3));
+    print_string "Fact 3 = ";
+    print_endline (string_of_int (Monoid.Calc_int.fact 3));
+    print_endline "\n*************** FLOAT ***************\n";
+    print_string "3.5 plus 2 = ";
+    print_endline (string_of_float (Monoid.Calc_float.add 3.5 2.0));
+    print_string "2.42 plus (10 * 4) = ";
+    print_endline (string_of_float (Monoid.Calc_float.add 2.42 (Monoid.Calc_float.mul 10.0 4.0)));
+    print_string "3 minus 1.2 = ";
+    print_endline (string_of_float (Monoid.Calc_float.sub 3.0 1.2));
+    print_string "3 mult 5 = ";
+    print_endline (string_of_float (Monoid.Calc_float.mul 3.0 5.0));
+    print_string "15 div 3 = ";
+    print_endline (string_of_float (Monoid.Calc_float.div 15.0 3.0));
+    print_string "3 power 3 = ";
+    print_endline (string_of_float (Monoid.Calc_float.power 3.0 3.0));
+    print_string "Fact 3 = ";
+    print_endline (string_of_float Monoid.(Calc_float.fact 3.0));
