@@ -31,5 +31,5 @@ class methane_combustion (m_count : int) (o_count : int) (co2_count : int) (h2o_
         method get_start = [(new Alkane.methane, m_count); (new Molecule.dioxygen, o_count)]
         method get_result = [(new Molecule.carbon_dioxide, co2_count); (new Molecule.water, h2o_count)]
 
-        method balance = new alkane_combustion 1 2 1 2
+        method balance = new methane_combustion 1 2 1 2
     end
