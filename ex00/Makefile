@@ -1,6 +1,6 @@
-TARGET = ex00
+TARGET = people
 
-SOURCES = ex00.ml
+SOURCES = people.ml main.ml
 
 OBJS = $(SOURCES:.ml=.cmx)
 

@@ -9,4 +9,7 @@ clean:
 fclean:
 	@for dir in $(SUBDIRS); do $(MAKE) fclean -C $$dir; done
 
+depend:
+	@for dir in $(SUBDIRS); do $(MAKE) depend -C $$dir; done
+
 re: fclean all
