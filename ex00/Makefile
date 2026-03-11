@@ -5,7 +5,7 @@ SOURCES = ex00.ml
 OBJS = $(SOURCES:.ml=.cmx)
 
 OCAMLC = ocamlopt
-FLAGS = unix.cmxa
+FLAGS =
 
 all: $(TARGET)
 
